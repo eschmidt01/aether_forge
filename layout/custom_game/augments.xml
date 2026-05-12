@@ -1,0 +1,23 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/styles/custom_game/augments.css" />
+    </styles>
+    <scripts>
+        <script src="file://{resources}/scripts/custom_game/augments.js" />
+    </scripts>
+
+    <Panel class="AugmentRoot" hittest="false">
+        <Panel id="DraftPanel" class="Hidden">
+            <Label id="Title" text="AETHER DRAFT" />
+            <Panel id="OptionContainer">
+                <Button id="Opt1" class="AugmentButton" onactivate="SelectOption(1)">
+                    <Label text="Option 1" id="Label1" />
+                </Button>
+                <Button id="Opt2" class="AugmentButton" onactivate="SelectOption(2)">
+                    <Label text="Option 2" id="Label2" />
+                </Button>
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

@@ -1,0 +1,13 @@
+<root>
+    <script>
+        // Disable the default Valve hero selection elements
+        GameUI.SetDefaultUIEnabled( DotaDefaultUIElement_t.DOTA_DEFAULT_UI_HERO_SELECTION_TEAMS, false );
+        GameUI.SetDefaultUIEnabled( DotaDefaultUIElement_t.DOTA_DEFAULT_UI_HERO_SELECTION_GAME_NAME, false );
+        GameUI.SetDefaultUIEnabled( DotaDefaultUIElement_t.DOTA_DEFAULT_UI_HERO_SELECTION_CLOCK, false );
+    </script>
+
+    <Panel>
+        <!-- The 'HeroSelection' type means this UI ONLY shows during the hero pick phase! -->
+        <CustomUIElement type="HeroSelection" layoutfile="file://{resources}/layout/custom_game/aether_hero_select.xml" />
+    </Panel>
+</root>

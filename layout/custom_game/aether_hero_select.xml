@@ -1,0 +1,28 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/aether_hero_select.css" />
+    </styles>
+    <scripts>
+        <script src="file://{resources}/scripts/custom_game/aether_hero_select.js" />
+    </scripts>
+
+    <Panel class="AetherHeroSelectRoot">
+        
+        <!-- PLACE YOUR LOGO HERE. Put a logo.png inside content/.../panorama/images/custom_game/ -->
+        <Image id="GameLogo" src="file://{images}/custom_game/logo.png" />
+        
+        <Label id="Title" text="AETHER FORGE: SELECT YOUR CHAMPION" />
+
+        <Panel id="HeroContainer">
+            <!-- Clicking this fires the JS function -->
+            <Button class="HeroBtn" onactivate="PickHero('npc_dota_hero_earthshaker')">
+                <Label text="Earthshaker" />
+            </Button>
+            
+            <Button class="HeroBtn" onactivate="PickHero('npc_dota_hero_juggernaut')">
+                <Label text="Juggernaut" />
+            </Button>
+        </Panel>
+
+    </Panel>
+</root>

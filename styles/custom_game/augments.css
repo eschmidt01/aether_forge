@@ -1,0 +1,67 @@
+/* The root container takes up the whole screen so we can position things inside it */
+.AugmentRoot {
+    width: 100%;
+    height: 100%;
+}
+
+/* The actual draft window */
+#DraftPanel {
+    width: 850px;
+    height: 400px;
+    horizontal-align: center;
+    vertical-align: bottom;
+    margin-bottom: 230px; /* Pushes it up right above the standard Dota ability bar */
+    
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #222222fa ), to( #080808fa ) );
+    border: 2px solid #a37d26; /* A nice Dota gold border */
+    box-shadow: 0px 0px 30px #000000aa;
+    
+    flow-children: down; /* Stacks children vertically */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* This is what JS uses to hide/show the panel */
+.Hidden {
+    visibility: collapse;
+}
+
+#Title {
+    color: #eaddb6;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    horizontal-align: center;
+    margin-bottom: 20px;
+    text-shadow: 0px 2px 4px black;
+}
+
+#OptionContainer {
+    flow-children: right; /* Stacks the 3 buttons horizontally */
+    horizontal-align: center;
+}
+
+.AugmentButton {
+    width: 240px;
+    height: 280px;
+    background-color: #1a1a1a;
+    border: 2px solid #333333;
+    margin: 0px 10px;
+    
+    transition-property: background-color, transform, border;
+    transition-duration: 0.15s;
+}
+
+.AugmentButton:hover {
+    background-color: #2a2a2a;
+    border: 2px solid #a37d26;
+    transform: scale3d( 1.05, 1.05, 1 ); /* Pops out when you hover */
+}
+
+.AugmentButton label {
+    color: white;
+    font-size: 20px;
+    horizontal-align: center;
+    vertical-align: center;
+    text-align: center;
+}
